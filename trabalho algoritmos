@@ -1,0 +1,1192 @@
+#include <stdio.h>
+#include <unistd.h>
+#include <stdlib.h>
+
+char nome[30];
+
+int jogo();
+int finalETEP();
+int finalRODOU();
+int finalMORREU();
+
+int grupoRM();
+int grupoRS();
+int grupoTJ();
+int grupoAt();
+
+int bolsistapupu();
+int bolsistanuarte();
+int vagabundo();
+
+int alimentarosgatos();
+int abrirginasio();
+int abrirpiscina();
+int acompanharensaio();
+int saladeartes();
+
+int gazeou();
+int correu();
+int banheiroginasio();
+int banheiroanexo();
+int foiprocampo();
+int FoipraAula();
+int Dia74();
+
+int provaiparuan();
+int provanuarte();
+int provavagabundo();
+
+int naopassoudeano();
+int passoudeano();
+
+////////////////////////////////////////////////////////////////////////////////
+
+int passoudeano(){
+    
+    sleep(1);
+    
+    printf(                                                                      
+     
+    "\n\n\n\x1b[92m ##:  :##   ######   ########   .####.   ######:    ######     :##:\n"
+    " ##    ##   ######   ########   ######   #######    ######      ##\n"
+    " :##  ##:     ##        ##     :##  ##:  ##   :##     ##       ####\n"
+    " :##  ##:     ##        ##     ##:  :##  ##    ##     ##       ####\n" 
+    "  ## .##      ##        ##     ##    ##  ##   :##     ##      :#  #:\n"
+    "  ##::##      ##        ##     ##    ##  #######:     ##       #::#\n" 
+    "  ##::##      ##        ##     ##    ##  ######       ##      ##  ##\n" 
+    "  :####:      ##        ##     ##    ##  ##   ##.     ##      ######\n"
+    "  .####.      ##        ##     ##:  :##  ##   ##      ##     .######.\n" 
+    "   ####       ##        ##     :##  ##:  ##   :##     ##     :##  ##:\n" 
+    "   ####     ######      ##      ######   ##    ##:  ######   ###  ###\n" 
+    "    ##      ######      ##      .####.   ##    ###  ######   ##:  :##\n\x1B[0m" 
+                                                                        );
+    
+    printf(
+        "\n\n\x1b[92m ######:     :##:     :####:    :####:    .####.   ##    ##\n"
+        " #######:     ##     :######   :######    ######   ##    ##\n" 
+        " ##   :##    ####    ##:  :#   ##:  :#   :##  ##:  ##    ##\n" 
+        " ##    ##    ####    ##        ##        ##:  :##  ##    ##\n" 
+        " ##   :##   :#  #:   ###:      ###:      ##    ##  ##    ##\n" 
+        " #######:    #::#    :#####:   :#####:   ##    ##  ##    ##\n"
+        " ######:    ##  ##    .#####:   .#####:  ##    ##  ##    ##\n" 
+        " ##         ######       :###      :###  ##    ##  ##    ##\n" 
+        " ##        .######.        ##        ##  ##:  :##  ##    ##\n" 
+        " ##        :##  ##:  #:.  :##  #:.  :##  :##  ##:  ##    ##\n"
+        " ##        ###  ###  #######:  #######:   ######   :######:\n" 
+        " ##        ##:  :##  .#####:   .#####:    .####.    :####:\x1B[0m\n\n\n"  
+                                                             );
+                                                            
+    int opcaocomeco = 0;
+    while(opcaocomeco != 3){
+    
+    for(int i = 1; i <= 4; i++){
+        printf("\x1b[92mOBRIGADO!\n");
+    }
+        
+    printf("\x1b[92mOBRIGADO POR JOGAR NOSSO JOGO, %s!\n\n", nome);
+    printf("1. JOGAR NOVAMENTE\n");
+    printf("2. VER CRIADORES\n");
+    printf("3. FINALIZAR\n\x1B[0m");
+
+    
+    scanf("%d", &opcaocomeco);
+    
+    if(opcaocomeco == 1){
+        jogo();
+        break;
+    } else if(opcaocomeco == 2){
+        printf("\n\n ===========================================================================================\n\n");
+        printf("    \x1B[36mFelipe Abreu\x1B[0m     \x1b[38;5;129mAntonio Virgílio\x1B[0m     \x1B[31mLucas Podosk\x1B[0m     \x1B[33mJoão Lucas\x1B[0m     \x1B[32mMarcos Vinícius\x1B[0m");
+        printf(" \n\n ===========================================================================================\n\n\n\n");
+    } else if(opcaocomeco == 3){
+        break;
+    } else{
+        printf("\nOpção inexistente, tente denovo.\n");
+        continue;
+    }
+
+    }
+
+    return 0;}
+
+
+////////////////////////////////////////////////////////////////////////////////
+
+int naopassoudeano(){
+    
+    sleep(1);
+    
+    printf(                                                                                          
+                                                                                          
+                                                                                          
+   "\n\n\n  \033[0;31m:####:    :##:    ###  ###  ########             .####.   ##:  :##  ########  ######:\n"  
+   "  ######     ##     ###  ###  ########             ######   ##    ##  ########  #######\n" 
+   ":##:  .#    ####    ###::###  ##                  :##  ##:  :##  ##:  ##        ##   :##\n" 
+   "##:         ####    ###  ###  ##                  ##:  :##  :##  ##:  ##        ##    ##\n" 
+   "##.        :#  #:   ## ## ##  ##                  ##    ##   ## .##   ##        ##   :##\n" 
+   "##          #::#    ##:##:##  #######             ##    ##   ##::##   #######   #######:\n" 
+   "##  ####   ##  ##   ##.##.##  #######             ##    ##   ##::##   #######   ######\n"   
+   "##. ####   ######   ## ## ##  ##                  ##    ##   :####:   ##        ##   ##.\n" 
+   "##:   ##  .######.  ##    ##  ##                  ##:  :##   .####.   ##        ##   ##\n"  
+   ":##:  ##  :##  ##:  ##    ##  ##                  :##  ##:    ####    ##        ##   :##\n"
+   " #######  ###  ###  ##    ##  ########             ######     ####    ########  ##    ##:\n"
+   "  :####.  ##:  :##  ##    ##  ########             .####.      ##     ########  ##    ###\033[0m\n\n\n"
+                                                                                          
+                                                                                          );
+    
+    
+    printf(                                                                                
+                                                                                
+                                                                                
+ "\033[0;31m######:   ########  ######:   ######:    .####.   ##:  :##   .####.   ##    ## \n"
+ "#######   ########  #######:  #######    ######   ##    ##   ######   ##    ## \n"
+ "##   :##  ##        ##   :##  ##   :##  :##  ##:  :##  ##:  :##  ##:  ##    ## \n"
+ "##    ##  ##        ##    ##  ##    ##  ##:  :##  :##  ##:  ##:  :##  ##    ## \n"
+ "##   :##  ##        ##   :##  ##   :##  ##    ##   ## .##   ##    ##  ##    ## \n"
+ "#######:  #######   #######:  #######:  ##    ##   ##::##   ##    ##  ##    ## \n"
+ "######    #######   ######:   ######    ##    ##   ##::##   ##    ##  ##    ## \n"
+ "##   ##.  ##        ##        ##   ##.  ##    ##   :####:   ##    ##  ##    ## \n"
+ "##   ##   ##        ##        ##   ##   ##:  :##   .####.   ##:  :##  ##    ## \n"
+ "##   :##  ##        ##        ##   :##  :##  ##:    ####    :##  ##:  ##    ## \n"
+ "##    ##: ########  ##        ##    ##:  ######     ####     ######   :######:\n" 
+ "##    ### ########  ##        ##    ###  .####.      ##      .####.    :####:\033[0m\n\n\n"  
+                                                                                
+                                                                                
+                                                                                );
+                                                                                
+    
+    int opcaocomeco = 0;
+    while(opcaocomeco != 3){
+        
+    for(int i = 1; i <= 4; i++){
+        printf("\033[0;31mHORRÍVEL!\n\n");
+    }
+    
+    printf("\033[0;31m1. JOGAR NOVAMENTE\n");
+    printf("2. VER CRIADORES\n");
+    printf("3. FINALIZAR\n");
+    printf("\n\n\033[0m");
+    
+    scanf("%d", &opcaocomeco);
+    
+    if(opcaocomeco == 1){
+        jogo();
+        break;
+    } else if(opcaocomeco == 2){
+        printf("\n\n ===========================================================================================\n\n");
+        printf("    \x1B[36mFelipe Abreu\x1B[0m     \x1b[38;5;129mAntonio Virgílio\x1B[0m     \x1B[31mLucas Podosk\x1B[0m     \x1B[33mJoão Lucas\x1B[0m     \x1B[32mMarcos Vinícius\x1B[0m");
+        printf(" \n\n ===========================================================================================\n\n\n\n");
+    } else if(opcaocomeco == 3){
+        break;
+    } else{
+        printf("\nOpção inexistente, tente denovo.\n");
+        continue;
+    }
+
+    }
+
+    return 0;
+                                                                                          
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int provaiparuan(){
+    
+    sleep(4);
+    system("clear");
+    printf("\033[4m\x1b[92mDIA 85\033[0m\x1B[0m\n\n");
+    printf("Hoje você fará uma prova que vai determinar se você \x1b[92mpassa\x1B[0m de ano ou \x1B[31mnão\x1B[0m. Ela será baseada na atividade extracurricular que você escolheu. \033[1;33mBoa sorte\x1B[0m\n");
+    printf("OBS: NÃO RASURE A PROVA.\n\n");
+    printf("Nome: %s\n", nome);
+    printf("Professor: Iparuan Demeiros\n\n");
+    
+    int acertosiparuan = 0;
+    
+    int resposta1iparuan;
+    int resposta2iparuan;
+    int resposta3iparuan;
+    int resposta4iparuan;
+    int resposta5iparuan;
+    
+    printf("\n(1) \x1b[92mQuantos jogadores tem na linha em um jogo de basquete?\x1B[0m\n\n");
+    printf("1. 4 jogadores\n");
+    printf("2. 5 jogadores\n");
+    printf("3. 6 jogadores\n");
+    printf("4. 7 jogadores\n");
+    scanf("%d", &resposta1iparuan);
+    
+    printf("\n(2) \x1b[92mDepois de uma expulsão no futsal, em quantos minutos pode entrar outro jogador?\x1B[0m\n\n");
+    printf("1. 2 minutos\n");
+    printf("2. 3 minutos\n");
+    printf("3. 1 minutos\n");
+    printf("4. 4 minutos\n");
+    scanf("%d", &resposta2iparuan);
+    
+    printf("\n(3) \x1b[92mQual escola ginasta visava o preparamento para guerras?\x1B[0m\n\n");
+    printf("1. Alemã\n");
+    printf("2. Brasileira\n");
+    printf("3. Russa\n");
+    printf("4. Francesa\n");
+    scanf("%d", &resposta3iparuan);
+    
+    printf("\n(4) \x1b[92mO dedão do pé corresponde a qual orgão interno?\x1B[0m\n\n");
+    printf("1. Fígado\n");
+    printf("2. Rins\n");
+    printf("3. Cérebro\n");
+    printf("4. Pulmões\n");
+    scanf("%d", &resposta4iparuan);
+    
+    printf("\n(5) \x1b[92mQual dos seguintes é um benefício da vitamina B12?\x1B[0m\n\n");
+    printf("1. Doença de Parkinson\n");
+    printf("2. Aumento do risco de câncer\n");
+    printf("3. Diminuição de testosterona\n");
+    printf("4. Melhora da saúde neurológica\n");
+    scanf("%d", &resposta5iparuan);
+    
+    if(resposta1iparuan == 2){
+        acertosiparuan++;
+    }
+    
+    if(resposta2iparuan == 1){
+        acertosiparuan++;
+    } 
+    
+    if(resposta3iparuan == 1){
+        acertosiparuan++;
+    } 
+    
+    if(resposta4iparuan == 3){
+        acertosiparuan++;
+    } 
+    
+    if(resposta5iparuan == 4){
+        acertosiparuan++;
+    } 
+    
+    int notaiparuan = acertosiparuan * 2;
+    
+    if(notaiparuan >= 6){
+        printf("\n\x1b[92mNota final = %d\x1B[0m", notaiparuan);
+        passoudeano();
+    } else{
+        printf("\n\x1B[31mNota final = %d\x1B[0m", notaiparuan);
+        naopassoudeano();
+    }
+    
+    
+    return 0;
+    
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int provanuarte(){
+    
+    sleep(4);
+    system("clear");
+    printf("\033[4m\x1b[92mDIA 85\033[0m\x1B[0m\n\n");
+    printf("Hoje você fará uma prova que vai determinar se você \x1b[92mpassa\x1B[0m de ano ou \x1B[31mnão\x1B[0m. Ela será baseada na atividade extracurricular que você escolheu. \033[1;33mBoa sorte\x1B[0m\n");
+    printf("OBS: NÃO RASURE A PROVA.\n\n");
+    printf("Nome: %s\n", nome);
+    printf("Professora: Cebeka Rarozza\n\n");
+    
+    int acertoscebeka = 0;
+    
+    int resposta1cebeka;
+    int resposta2cebeka;
+    int resposta3cebeka;
+    int resposta4cebeka;
+    int resposta5cebeka;
+    
+    
+    printf("\n(1) \x1b[92mO movimento artístico que buscava representar a realidade de forma objetiva foi o:\x1B[0m\n\n");
+    printf("1. Romantismo\n");
+    printf("2. Realismo\n");
+    printf("3. Expressionismo\n");
+    printf("4. Surrealismo\n");
+    scanf("%d", &resposta1cebeka);
+    
+    printf("\n(2) \x1b[92mNo teatro, quem é responsável por organizar a encenação e orientar os atores?\x1B[0m\n\n");
+    printf("1. Ator\n");
+    printf("2. Dramaturgo\n");
+    printf("3. Cenógrafo\n");
+    printf("4. Diretor\n");
+    scanf("%d", &resposta2cebeka);
+    
+    printf("\n(3) \x1b[92mQual a origem do teatro no Brasil? \x1B[0m\n\n");
+    printf("1. Após os portugueses chegarem ao Brasil, No período Brasil colônia\n");
+    printf("2. Criado pelos indigenas a partir de ideias em 1873\n");
+    printf("3. tem suas origens remotas nas práticas de evangelização dos jesuítas no século XVI\n");
+    printf("4. Criado nas ruas de São Paulo em 2002\n");
+    scanf("%d", &resposta3cebeka);
+    
+    printf("\n(4) \x1b[92mQuando o teatro foi criado?\x1B[0m\n\n");
+    printf("1. Século VI a.C\n");
+    printf("2. 2013\n");
+    printf("3. 1578\n");
+    printf("4. Século XI\n");
+    scanf("%d", &resposta4cebeka);
+    
+    printf("\n(5) \x1b[92mQual é a principal função da arte?\x1B[0m\n\n");
+    printf("1. Entreter o público sem transmitir mensagens\n");
+    printf("2. Expressar ideias e emoções\n");
+    printf("3. Criar normas sociais e comportamentais\n");
+    printf("4. Criar leis e regras\n");
+    scanf("%d", &resposta5cebeka);
+    
+    if(resposta1cebeka == 2){
+        acertoscebeka++;
+    }
+    
+    if(resposta2cebeka == 4){
+        acertoscebeka++;
+    } 
+    
+    if(resposta3cebeka == 3){
+        acertoscebeka++;
+    } 
+    
+    if(resposta4cebeka == 1){
+        acertoscebeka++;
+    } 
+    
+    if(resposta5cebeka == 2){
+        acertoscebeka++;
+    } 
+    
+    int notacebeka = acertoscebeka * 2;
+    
+    if(notacebeka >= 6){
+        printf("\n\x1b[92mNota final = %d\x1B[0m", notacebeka);
+        passoudeano();
+    } else{
+        printf("\n\x1B[31mNota final = %d\x1B[0m", notacebeka);
+        naopassoudeano();
+    }
+    
+    return 0;
+    
+}
+    
+////////////////////////////////////////////////////////////////////////////////
+
+int provavagabundo(){
+    
+    sleep(4);
+    system("clear");
+    printf("\033[4m\x1b[92mDIA 85\033[0m\x1B[0m\n\n");
+    printf("Hoje você fará uma prova que vai determinar se você \x1b[92mpassa\x1B[0m de ano ou \x1B[31mnão\x1B[0m. Ela será baseada na atividade extracurricular que você escolheu.\n");
+    printf("Já que você decidiu ser vagabundo e não fazer nada, deve ter tido bastante tempo para estudar as outras matérias, não é mesmo?. \033[1;33mBoa sorte\x1B[0m\n");
+    printf("OBS: NÃO RASURE A PROVA.\n\n");
+    
+    int acertosvagabundo = 0;
+    
+    int resposta1vagabundo;
+    int resposta2vagabundo;
+    int resposta3vagabundo;
+    int resposta4vagabundo;
+    int resposta5vagabundo;
+    
+    
+    printf("\n(1) \x1b[92mConsidere a sequência: 2, 6, 18, 54, _ ; qual alternativa completa corretamente a sequência?\x1B[0m\n\n");
+    printf("1. 72\n");
+    printf("2. 81\n");
+    printf("3. 108\n");
+    printf("4. 162\n");
+    scanf("%d", &resposta1vagabundo);
+    
+    printf("\n(2) \x1b[92mAssinale a alternativa em que a concordância verbal está CORRETA:\x1B[0m\n\n");
+    printf("1. Fazem dois anos que não nos vemos\n");
+    printf("2. Houveram muitos problemas na prova\n");
+    printf("3. Existe muitas dúvidas sobre o tema\n");
+    printf("4. Faz dois anos que não nos vemos\n");
+    scanf("%d", &resposta2vagabundo);
+    
+    printf("\n(3) \x1b[92mQuem foi o primeiro presidente do Brasil após a Proclamação da República?\x1B[0m \n\n");
+    printf("1. Getúlio Vargas\n");
+    printf("2. Dom Pedro I\n");
+    printf("3. Deodoro da Fonseca\n");
+    printf("4. Dom Pedro II\n");
+    scanf("%d", &resposta3vagabundo);
+    
+    printf("\n(4) \x1b[92mQual das alternativas abaixo descreve corretamente a passagem do estado sólido direto para o gasoso?\x1B[0m\n\n");
+    printf("1. Sublimação\n");
+    printf("2. Vaporização\n");
+    printf("3. Fusão\n");
+    printf("4. Condensação\n");
+    scanf("%d", &resposta4vagabundo);
+    
+    printf("\n(5) \x1b[92mQual desses países não é uma ilha?\x1B[0m\n\n");
+    printf("1. Madagascar\n");
+    printf("2. Líbia\n");
+    printf("3. Indonésia\n");
+    printf("4. Sri Lanka\n");
+    scanf("%d", &resposta5vagabundo);
+    
+    if(resposta1vagabundo == 4){
+        acertosvagabundo++;
+    }
+    
+    if(resposta2vagabundo == 4){
+        acertosvagabundo++;
+    } 
+    
+    if(resposta3vagabundo == 3){
+        acertosvagabundo++;
+    } 
+    
+    if(resposta4vagabundo == 1){
+        acertosvagabundo++;
+    } 
+    
+    if(resposta5vagabundo == 2){
+        acertosvagabundo++;
+    } 
+    
+    int notavagabundo = acertosvagabundo * 2;
+    
+    if(notavagabundo >= 6){
+        printf("\n\x1b[92mNota final = %d\x1B[0m", notavagabundo);
+        passoudeano();
+    } else{
+        printf("\n\x1B[31mNota final = %d\x1B[0m", notavagabundo);
+        naopassoudeano();
+    }
+    
+    return 0;
+    
+}
+    
+////////////////////////////////////////////////////////////////////////////////
+
+int finalMORREU(){
+    
+    sleep(4);
+    
+    printf(                                                                                          
+                                                                                          
+                                                                                          
+   "  \033[0;31m:####:    :##:    ###  ###  ########             .####.   ##:  :##  ########  ######:\n"  
+   "  ######     ##     ###  ###  ########             ######   ##    ##  ########  #######\n" 
+   ":##:  .#    ####    ###::###  ##                  :##  ##:  :##  ##:  ##        ##   :##\n" 
+   "##:         ####    ###  ###  ##                  ##:  :##  :##  ##:  ##        ##    ##\n" 
+   "##.        :#  #:   ## ## ##  ##                  ##    ##   ## .##   ##        ##   :##\n" 
+   "##          #::#    ##:##:##  #######             ##    ##   ##::##   #######   #######:\n" 
+   "##  ####   ##  ##   ##.##.##  #######             ##    ##   ##::##   #######   ######\n"   
+   "##. ####   ######   ## ## ##  ##                  ##    ##   :####:   ##        ##   ##.\n" 
+   "##:   ##  .######.  ##    ##  ##                  ##:  :##   .####.   ##        ##   ##\n"  
+   ":##:  ##  :##  ##:  ##    ##  ##                  :##  ##:    ####    ##        ##   :##\n"
+   " #######  ###  ###  ##    ##  ########             ######     ####    ########  ##    ##:\n"
+   "  :####.  ##:  :##  ##    ##  ########             .####.      ##     ########  ##    ###\033[0m\n\n\n"
+                                                                                          
+                                                                                          );
+                                                                                          
+    printf(                                                             
+ 
+    "       \x1B[31m::::    ::::   ::::::::  :::::::::  :::::::::  :::::::::: :::    :::\n"
+    "       +:+:+: :+:+:+ :+:    :+: :+:    :+: :+:    :+: :+:        :+:    :+:\n" 
+    "       +:+ +:+:+ +:+ +:+    +:+ +:+    +:+ +:+    +:+ +:+        +:+    +:+\n" 
+    "       +#+  +:+  +#+ +#+    +:+ +#++:++#:  +#++:++#:  +#++:++#   +#+    +:+\n" 
+    "       +#+       +#+ +#+    +#+ +#+    +#+ +#+    +#+ +#+        +#+    +#+\n" 
+    "       #+#       #+# #+#    #+# #+#    #+# #+#    #+# #+#        #+#    #+#\n" 
+    "       ###       ###  ########  ###    ### ###    ### ##########  ########\x1B[0m\n\n\n"  
+ );
+ 
+    int opcaocomeco = 0;
+    while(opcaocomeco != 3){
+    
+    printf("\033[0;31m1. JOGAR NOVAMENTE\n");
+    printf("2. VER CRIADORES\n");
+    printf("3. FINALIZAR\n");
+    printf("\n\n\n\033[0m");
+    
+    scanf("%d", &opcaocomeco);
+    
+    if(opcaocomeco == 1){
+        jogo();
+        break;
+    } else if(opcaocomeco == 2){
+        printf("\n\n ===========================================================================================\n\n");
+        printf("    \x1B[36mFelipe Abreu\x1B[0m     \x1b[38;5;129mAntonio Virgílio\x1B[0m     \x1B[31mLucas Podosk\x1B[0m     \x1B[33mJoão Lucas\x1B[0m     \x1B[32mMarcos Vinícius\x1B[0m");
+        printf(" \n\n ===========================================================================================\n\n\n\n");
+    } else if(opcaocomeco == 3){
+        break;
+    } else{
+        printf("\nOpção inexistente, tente denovo.\n");
+        continue;
+    }
+
+    }
+    
+     
+    return 0;
+}
+
+
+
+////////////////////////////////////////////////////////////////////////////////
+
+int finalRODOU(){
+    
+    sleep(5);
+    
+    printf(                                                                                          
+                                                                                          
+                                                                                          
+   "  \033[0;31m:####:    :##:    ###  ###  ########             .####.   ##:  :##  ########  ######:\n"  
+   "  ######     ##     ###  ###  ########             ######   ##    ##  ########  #######\n" 
+   ":##:  .#    ####    ###::###  ##                  :##  ##:  :##  ##:  ##        ##   :##\n" 
+   "##:         ####    ###  ###  ##                  ##:  :##  :##  ##:  ##        ##    ##\n" 
+   "##.        :#  #:   ## ## ##  ##                  ##    ##   ## .##   ##        ##   :##\n" 
+   "##          #::#    ##:##:##  #######             ##    ##   ##::##   #######   #######:\n" 
+   "##  ####   ##  ##   ##.##.##  #######             ##    ##   ##::##   #######   ######\n"   
+   "##. ####   ######   ## ## ##  ##                  ##    ##   :####:   ##        ##   ##.\n" 
+   "##:   ##  .######.  ##    ##  ##                  ##:  :##   .####.   ##        ##   ##\n"  
+   ":##:  ##  :##  ##:  ##    ##  ##                  :##  ##:    ####    ##        ##   :##\n"
+   " #######  ###  ###  ##    ##  ########             ######     ####    ########  ##    ##:\n"
+   "  :####.  ##:  :##  ##    ##  ########             .####.      ##     ########  ##    ###\033[0m\n\n\n"
+                                                                                          
+                                                                                          );
+    
+    printf( "\x1B[31m *******     *******   *******     *******   **     **\n"
+            "/**////**   **/////** /**////**   **/////** /**    /**     1. JOGAR NOVAMENTE\n"
+            "/**   /**  **     //**/**    /** **     //**/**    /**     2. VER CRIADORES\n"
+            "/*******  /**      /**/**    /**/**      /**/**    /**     3. FINALIZAR\n"
+            "/**///**  /**      /**/**    /**/**      /**/**    /**\n"
+            "/**  //** //**     ** /**    ** //**     ** /**    /**\n"
+            "/**   //** //*******  /*******   //*******  //*******\n" 
+            "//     //   ///////   ///////     ///////    ///////\n\x1B[0m" );
+            
+    int opcaocomeco = 0;
+    while(opcaocomeco != 3){
+        
+    scanf("%d", &opcaocomeco);
+        
+    if(opcaocomeco == 1){
+        jogo();
+        break;
+    } else if(opcaocomeco == 2){
+        printf("\n\n ===========================================================================================\n\n");
+        printf("    \x1B[36mFelipe Abreu\x1B[0m     \x1b[38;5;129mAntonio Virgílio\x1B[0m     \x1B[31mLucas Podosk\x1B[0m     \x1B[33mJoão Lucas\x1B[0m     \x1B[32mMarcos Vinícius\x1B[0m");
+        printf(" \n\n ===========================================================================================\n\n\n\n");
+    } else if(opcaocomeco == 3){
+        break;
+    } else{
+        printf("\nOpção inexistente, tente denovo.\n");
+        continue;
+    }
+
+    }
+    
+    return 0;
+    
+    
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int abrirpiscina(){
+    
+    printf("\n\n\x1b[92m=======================================\x1B[0m\n\n");
+    printf("Depois de abrir a piscina, você vai abrir o ginásio.\n");
+    printf("Os atletas estão com muita raiva pela demora.\n\n");
+    printf("Ao ir alimentar os gatos, você percebe que muitos deles \x1B[31mmorreram desnutridos.\x1B[0m\n");
+    printf("\x1B[33mIparuan\x1B[0m vê isso e você \x1B[31msofre as consequências.\x1B[0m\n\n\n");
+    finalRODOU();
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int abrirginasio(){
+    
+    printf("\n\n\x1b[92m=======================================\x1B[0m\n\n");
+    printf("Depois de abrir o portão do ginásio, você vai abrir a piscina.\n");
+    printf("As idosas estão com muita raiva pela demora.\n\n");
+    printf("Ao ir alimentar os gatos, você percebe que muitos deles \x1B[31mmorreram desnutridos.\x1B[0m\n");
+    printf("\x1B[33mIparuan\x1B[0m vê isso e você \x1B[31msofre as consequências.\x1B[0m\n\n\n");
+    finalRODOU();
+}
+    
+////////////////////////////////////////////////////////////////////////////////
+
+int alimentarosgatos(){
+    
+    printf("\n\n\x1b[92m=======================================\x1B[0m\n\n");
+    printf("Depois de dar a ração para os gatos, você vai fazer os outros serviços.\n");
+    printf("As pessoas ficam um pouco insatisfeitas com a demora, mas no final fica tudo bem.\n");
+   
+    provaiparuan();
+    
+    return 0;
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int bolsistapupu(){
+    
+    printf("\n\n\x1b[92m=======================================\x1B[0m\n\n");
+    printf("No seu primeiro dia de trabalho, \x1B[33mIparuan\x1B[0m lhe solicitou ajuda em algumas coisas. Qual dessas atividades você faz primeiro?\n");
+    printf("1. Dar ração para os gatos\n");
+    printf("2. Abrir o ginásio para os atletas\n");
+    printf("3. Abrir a piscina para as idosas\n");
+    int atividadepupu = 5;
+    scanf("%d", &atividadepupu);
+    
+    while(atividadepupu != 5){
+
+   if(atividadepupu == 1){
+        alimentarosgatos();
+        break;
+    } else if(atividadepupu == 2){
+        abrirginasio();
+        break;
+    }else if(atividadepupu == 3){
+        abrirpiscina();
+        break;
+    } else{
+        printf("\nOpção inexistente, tente denovo.\n");
+        continue;
+    }
+
+}
+    
+    return 0;
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int saladeartes(){
+    
+    printf("\n\x1b[92m=======================================\x1B[0m\n\n");
+    printf("Você foi acompanhar os alunos na sala de Artes, mas devido a uma falta de atenção,\n");
+    printf("um dos alunos que estava sob sua responsabilidade cortou um dedo fora com um estilete.\n\n");
+    printf("A SAMU chegou rápido e o aluno conseguiu se recuperar, mas \033[1;33mCebeka\x1B[0m não ficou nada feliz com isso.\n");
+    printf("Você foi demitido.\n\n");
+    finalRODOU();
+    
+    return 0;
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int acompanharensaio(){
+    
+    printf("\n\x1b[92m=======================================\x1B[0m\n\n");
+    printf("Você foi acompanhar o ensaio dos alunos e conseguiu corrigir muitos erros na peça deles.\n");
+    printf("A professora \033[1;33mCebeka Rarozza\x1B[0m reconheceu o seu bom trabalho e te parabenizou!\n");
+    provanuarte();
+    
+    
+    return 0;
+}
+////////////////////////////////////////////////////////////////////////////////
+
+int bolsistanuarte(){
+    
+    printf("\n\x1b[92m=======================================\x1B[0m\n\n");
+    printf("No seu primeiro dia de trabalho, você foi designado pela professora \033[1;33mCebeka Rarozza\x1B[0m para fazer algumas tarefas.\n");
+    printf("Qual você irá fazer?\n\n");
+    printf("1. Acompanhar ensaio de outros alunos\n");
+    printf("2. Acompanhar alunos na sala de artes\n");
+    int atividadenuarte = 5;
+    scanf("%d", &atividadenuarte);
+    
+    while(atividadenuarte != 6){
+
+   if(atividadenuarte == 1){
+        acompanharensaio();
+        break;
+    } else if(atividadenuarte == 2){
+        saladeartes();
+        break;
+    } else{
+        printf("\nOpção inexistente, tente denovo.\n");
+        continue;
+    }
+
+}
+    
+    
+    return 0;
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int vagabundo(){
+    
+    printf("\n\x1b[92m=======================================\x1B[0m\n\n");
+    printf("Ô preguiça grande...\n");
+    provavagabundo();
+    
+    return 0;
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int Dia74(){
+    
+    sleep(2);
+    
+    system("clear");
+    
+    printf("\n\n\033[4m\x1b[92mDIA 74\033[0m\x1B[0m\n"
+    "\nSeus amigos estão indo praticar atividades extracurriculares, e você se vê em um dilema.\n"
+    "ESCOLHA UMA \x1B[36mATIVIDADE EXTRACURRICULAR:\x1B[0m\n\n" );
+    
+int extracurricular = 0;
+while(extracurricular != 1){
+
+printf("1. Bolsista de Iparuan\n"
+"2. Bolsista do Nuarte\n"
+"3. Seja um vagabundo e não faça nada\n");
+scanf("%d", &extracurricular);    
+
+   if(extracurricular == 1){
+        bolsistapupu();
+        break;
+    } else if(extracurricular == 2){
+        bolsistanuarte();
+        break;
+    }else if(extracurricular == 3){
+        vagabundo();
+        break;
+    } else{
+        printf("\nOpção inexistente, tente denovo.\n");
+        continue;
+    }
+
+}
+
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int foiprocampo(){
+    
+    printf("\n\n\x1b[92m=======================================\x1B[0m\n\n");
+    printf("Você está seguro, \x1b[31mpor enquanto...\x1B[0m\n");
+    printf("\n\x1b[92m=======================================\x1B[0m\n\n");
+    Dia74();
+    return 0;
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int finalETEP(){
+    
+    sleep(3);
+    
+    printf(                                                                                          
+                                                                                          
+                                                                                          
+   "  \033[0;31m:####:    :##:    ###  ###  ########             .####.   ##:  :##  ########  ######:\n"  
+   "  ######     ##     ###  ###  ########             ######   ##    ##  ########  #######\n" 
+   ":##:  .#    ####    ###::###  ##                  :##  ##:  :##  ##:  ##        ##   :##\n" 
+   "##:         ####    ###  ###  ##                  ##:  :##  :##  ##:  ##        ##    ##\n" 
+   "##.        :#  #:   ## ## ##  ##                  ##    ##   ## .##   ##        ##   :##\n" 
+   "##          #::#    ##:##:##  #######             ##    ##   ##::##   #######   #######:\n" 
+   "##  ####   ##  ##   ##.##.##  #######             ##    ##   ##::##   #######   ######\n"   
+   "##. ####   ######   ## ## ##  ##                  ##    ##   :####:   ##        ##   ##.\n" 
+   "##:   ##  .######.  ##    ##  ##                  ##:  :##   .####.   ##        ##   ##\n"  
+   ":##:  ##  :##  ##:  ##    ##  ##                  :##  ##:    ####    ##        ##   :##\n"
+   " #######  ###  ###  ##    ##  ########             ######     ####    ########  ##    ##:\n"
+   "  :####.  ##:  :##  ##    ##  ########             .####.      ##     ########  ##    ###\033[0m\n\n\n"
+                                                                                          
+                                                                                          );
+                                                                                          
+                                                                                          
+    int opcaocomeco = 0;
+    while(opcaocomeco != 3){
+    
+    printf("    \033[0;31m/$$$$$$$$ /$$$$$$$$ /$$$$$$$$ /$$$$$$$        1. JOGAR NOVAMENTE\n");
+    printf("    | $$_____/|__  $$__/| $$_____/| $$__  $$        2. VER CRIADORES\n");
+    printf("    | $$         | $$   | $$      | $$  | $$        3. FINALIZAR\n");
+    printf("    | $$$$$      | $$   | $$$$$   | $$$$$$$/\n");
+    printf("    | $$__/      | $$   | $$__/   | $$____/\n");
+    printf("    | $$         | $$   | $$      | $$\n");
+    printf("    | $$$$$$$$   | $$   | $$$$$$$$| $\n");
+    printf("    |________/   |__/   |________/|__/\n\n\n\n\033[0m");
+    
+    scanf("%d", &opcaocomeco);
+    
+    if(opcaocomeco == 1){
+        jogo();
+        break;
+    } else if(opcaocomeco == 2){
+        printf("\n\n ===========================================================================================\n\n");
+        printf("    \x1B[36mFelipe Abreu\x1B[0m     \x1b[38;5;129mAntonio Virgílio\x1B[0m     \x1B[31mLucas Podosk\x1B[0m     \x1B[33mJoão Lucas\x1B[0m     \x1B[32mMarcos Vinícius\x1B[0m");
+        printf(" \n\n ===========================================================================================\n\n\n\n");
+    } else if(opcaocomeco == 3){
+        break;
+    } else{
+        printf("\nOpção inexistente, tente denovo.\n");
+        continue;
+    }
+
+    }
+    
+    
+    return 0;
+    
+}
+
+
+////////////////////////////////////////////////////////////////////////////////
+
+int banheiroanexo(){
+    
+    printf("\n\n\x1b[92m=======================================\x1B[0m\n\n");
+    printf("Você se esconde em uma das cabines, mas \033[1;33mDavaniery\033[0m com sua sede de justiça, te acha, e você \x1B[31msofre as consequências.\n\n\n");
+    finalETEP();
+    return 0;
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int banheiroginasio(){
+    
+    printf("\n\n\x1b[92m=======================================\x1B[0m\n\n");
+    printf("Você se esconde em uma das cabines, mas \033[1;33mDavaniery\033[0m com sua sede de justiça, te acha, e você \x1B[31msofre as consequências.\n\n\n");
+    finalETEP();
+    return 0;
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int correu(){
+    
+    printf("\n\n\x1b[92m=======================================\x1B[0m\n\n");
+    printf("Você corre em direção ao CV, só que devido a um clima muito ventoso e um azar gigantesco,\num pedaço do telhado metálico do CV cai na sua cabeça e você \033[0;31mMORRE.\033[0m O campus voltou as atividades normais no dia segunte.\n\n\n");
+    finalMORREU();
+    
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int gazeou(){
+    
+    sleep(1);
+    
+    system("clear");
+    
+    int fuga = 0;
+    while(fuga != 1){
+        
+    printf("\n\033[1;31mDAVANIERY\033[31m ESTÁ CAÇANDO OS GAZEANTES.\n");
+    printf("\x1B[31m1. CORRER\n");
+    printf("\x1B[31m2. SE ESCONDER NO BANHEIRO DO GINÁSIO\n");
+    printf("\x1B[31m3. SE ESCONDER NO CAMPO\n");
+    printf("\x1B[31m4. SE ESCONDER NO BANHEIRO DO ANEXO\033[0m\n");
+    
+    scanf("%d", &fuga);
+        
+    
+    if(fuga == 1){
+        correu();
+        break;
+    } else if(fuga == 2){
+        banheiroginasio();
+        break;
+    } else if(fuga == 3){
+        foiprocampo();
+        break;
+    } else if(fuga == 4){
+        banheiroanexo();
+        break;
+    } else{
+        printf("\nOpção inexistente, tente denovo.\n");
+        continue;
+    }
+    
+    
+}
+
+    return 0;
+}   
+////////////////////////////////////////////////////////////////////////////////
+
+int FoipraAula(){
+    printf("\n\n\x1b[92m=======================================\x1B[0m\n\n");
+    printf("Você foi para a aula, e não teve nada demais.\n\x1B[36mVocê está seguro.\x1B[0m\n");
+    Dia74();
+    return 0;
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int grupoRM(){
+    printf("\n\x1b[92m=======================================\x1B[0m\n");
+    printf("\nDepois que acaba a aula, vocês vão para o intervalo. A cantina está servindo:\nPão Pizza com suco de cajá.");
+    printf("\n\n\033[1;33mCRANILDINHO MR. AURA:\033[0m %s, a próxima aula vai ser de \033[1;33mDavaniery\033[0m, doido. Vamo gazear galado?\n", nome);
+    
+    int gazear = 0;
+    while(gazear != 1){
+        
+    printf("\n1. Ir para a aula");
+    printf("\n2. GAZEAR COM CRANILDINHO\n");
+    scanf("%d", &gazear);
+    
+    if(gazear == 1){
+        FoipraAula();
+        break;
+    } else if(gazear == 2){
+        gazeou();
+        break;
+    } else{
+        printf("\nOpção inexistente, tente denovo.\n");
+        continue;
+    }
+    
+}
+    return 0;
+    
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int grupoRS(){
+    printf("\n\x1b[92m=======================================\x1B[0m\n");
+    printf("\nDepois que acaba a aula, vocês vão para o intervalo. A cantina está servindo:\nPão com patê de morcego com suco de beterraba.");
+    printf("\n\n\033[1;33mMARCELINHO:\033[0m A próxima aula é de \033[1;33mDavaniery\033[0m, bora gazear e ouvir rock, vai ser do c@r@l#0, %s\n", nome);
+    
+    int gazear = 0;
+    while(gazear != 1){
+        
+    printf("\n1. Ir para a aula");
+    printf("\n2. GAZEAR COM MARCELINHO\n");
+    scanf("%d", &gazear);
+    
+    if(gazear == 1){
+        FoipraAula();
+        break;
+    } else if(gazear == 2){
+        gazeou();
+        break;
+    } else{
+        printf("\nOpção inexistente, tente denovo.\n");
+        continue;
+    }
+    
+}
+    return 0;
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int grupoTJ(){
+    printf("\n\x1b[92m=======================================\x1B[0m\n");
+    printf("\nDepois que acaba a aula, vocês vão para o intervalo. A cantina está servindo:\nBolo com achocolatado.");
+    printf("\n\n\033[1;33mIRMÃO DINO:\033[0m Jovem, tô meio cansado, vamo descansar no anexo ao invés de ir pra aula de \033[1;33mDavaniery\033[0m?\n");
+    
+    int gazear = 0;
+    while(gazear != 1){
+        
+    printf("\n1. Ir para a aula");
+    printf("\n2. DESCANSAR COM IRMÃO DINO\n");
+    scanf("%d", &gazear);
+    
+    if(gazear == 1){
+        FoipraAula();
+        break;
+    } else if(gazear == 2){
+        gazeou();
+        break;
+    } else{
+        printf("\nOpção inexistente, tente denovo.\n");
+        continue;
+    }
+    
+}
+    return 0;
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int grupoAt(){
+    printf("\n\x1b[92m=======================================\x1B[0m\n");
+    printf("\nDepois que acaba a aula, vocês vão para o intervalo. A cantina está servindo:\nPão com queijo e melancia.");
+    printf("\n\n\033[1;33mPOÃO JEDRO:\x1B[0m Não quero ir ver essa aula de \033[1;33mDavaniery\033[0m não mano, vamo ficar no ginásio?\n");
+    
+    int gazear = 0;
+    while(gazear != 1){
+        
+    printf("\n1. Ir para a aula");
+    printf("\n2. IR PRO GINÁSIO COM POÃO JEDRO\n");
+    scanf("%d", &gazear);
+    
+    if(gazear == 1){
+        FoipraAula();
+        break;
+    } else if(gazear == 2){
+        gazeou();
+        break;
+    } else{
+        printf("\nOpção inexistente, tente denovo.\n");
+        continue;
+    }
+    
+}
+    return 0;
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+int jogo(){
+    
+    int curso = 0;
+    while(curso != 1 && curso != 2)
+    {
+    
+    system("clear");
+    
+    printf( "\n\n\033[4m\x1b[92mDIA 1\033[0m\x1B[0m\n" );
+    printf("\nOlá Calouro! Bem vindo ao \x1b[92mIFPAR\x1B[0m. Seu objetivo é passar de ano sendo um \x1B[36maluno exemplar\x1B[0m. Pense bem nas suas escolhas. Escolha o seu curso:\n");
+    printf("\n1. MECATRÔNICA\n2. INFORMÁTICA\n");
+    scanf("%d", &curso);
+    
+    if(curso == 1){
+        printf("Esplêndida escolha!\n\n");
+        break;
+    } else if(curso == 2){
+        printf("Boa escolha!\n\n");
+        break;
+    } else{
+        printf("\nOpção inexistente, tente denovo.\n");
+        continue;
+    }
+    
+    }
+    
+    int turno = 0;
+    while(turno != 1 && turno != 2)
+    {
+    
+    printf("Agora escolha o seu turno:\n");
+    printf("\n1. MATUTINO\n2. VESPERTINO\n");
+    scanf("%d", &turno);
+    
+    if(turno == 1){
+        printf("Esplêndida escolha!\n\n");
+        break;
+    } else if(turno == 2){
+        printf("Boa escolha!\n\n");
+        break;
+    } else{
+        printf("\nOpção inexistente, tente denovo.\n");
+        continue;
+    }
+    
+    }
+    
+    sleep(1);
+    
+    system("clear");
+    
+    printf("\x1b[92m=======================================\x1B[0m\n\nVocê está no seu primeiro dia de aula. Na aula do professor \n\033[1;33mIparuan Demeiros.\033[0m Todos começam a se apresentar, e chega sua vez.\n");
+    printf("\nApresente-se.\nDIGITE O SEU NOME: ");
+    scanf("%s", nome);
+    
+    printf("\n\033[1;33mIPARUAN:\033[0m Bem vindo ao \x1B[32mIFPAR\033[0m, %s!", nome);
+    
+    int grupo = 0;
+    while(grupo != 3){
+    
+    printf("\n\n\x1b[92m=======================================\x1B[0m\n");
+    printf("\nVocê olha ao redor da sala e vê vários grupos diferentes, com qual grupo você irá se enturmar?\n");
+    printf("1. Resenha máxima\n");
+    printf("2. Roqueiros safados\n");
+    printf("3. Testemunhas de Jeová\n");
+    printf("4. Atletas\n");
+    
+    scanf("%d", &grupo);
+    
+        
+    if(grupo == 1){
+        grupoRM(nome);
+        break;
+    } else if(grupo == 2){
+        grupoRS(nome);
+        break;
+    } else if(grupo == 3){
+        grupoTJ();
+        break;
+    } else if(grupo == 4){
+        grupoAt();
+        break;
+    } else {
+        printf("\nOpção inexistente, tente denovo.\n");
+        continue;
+    }
+    
+    
+    
+}
+
+return 0;
+
+}
+    
+////////////////////////////////////////////////////////////////////////////////
+
+int main()
+{
+
+    int opcaocomeco = 0;
+    while(opcaocomeco != 3){
+    
+    printf(                                                                   
+                                                                   
+   "\x1B[33m  mm            mm   m    m mmmmmm mm   mmmmmmmm m    m mmmmm    mm\n" 
+   "  ##            ##   'm  m' #      #'m  #   #    #    # #   '#   ##\n"  
+   " #  #          #  #   #  #  #mmmmm # #m #   #    #    # #mmmm'  #  #\n" 
+   " #mm#          #mm#   'mm'  #      #  # #   #    #    # #   'm  #mm#\n"
+   "#    #        #    #   ##   #mmmmm #   ##   #    'mmmm' #    ' #    #\n\n"
+                                                                      );
+                                                                      
+    printf(                                                                                               
+                                                                                               
+  "\033[31mIIIIIIIIII\033[0m\x1b[92mFFFFFFFFFFFFFFFFFFFFFFPPPPPPPPPPPPPPPPP        AAA               RRRRRRRRRRRRRRRRR\n"   
+  "\033[31mI::::::::I\033[0m\x1b[92mF::::::::::::::::::::FP::::::::::::::::P      A:::A              R::::::::::::::::R\n"  
+  "\033[31mI::::::::I\033[0m\x1b[92mf::::::::::::::::::::FP::::::PPPPPP:::::P    A:::::A             R::::::RRRRRR:::::R\n" 
+  "\033[31mII::::::II\033[0m\x1b[92mFF::::::FFFFFFFFF::::FPP:::::P     P:::::P  A:::::::A            RR:::::R     R:::::R\n"
+  "  I::::I    F:::::F       FFFFFF  P::::P     P:::::P A:::::::::A             R::::R     R:::::R\n"
+  "  I::::I    F:::::F               P::::P     P:::::PA:::::A:::::A            R::::R     R:::::R\n"
+  "  I::::I    F::::::FFFFFFFFFF     P::::PPPPPP:::::PA:::::A A:::::A           R::::RRRRRR:::::R\n"
+  "  I::::I    F:::::::::::::::F     P:::::::::::::PPA:::::A   A:::::A          R:::::::::::::RR\n"
+  "  I::::I    F:::::::::::::::F     P::::PPPPPPPPP A:::::A     A:::::A         R::::RRRRRR:::::R\n"
+  "  I::::I    F::::::FFFFFFFFFF     P::::P        A:::::AAAAAAAAA:::::A        R::::R     R:::::R\n"
+  "  I::::I    F:::::F               P::::P       A:::::::::::::::::::::A       R::::R     R:::::R\n"
+  "  I::::I    F:::::F               P::::P      A:::::AAAAAAAAAAAAA:::::A      R::::R     R:::::R\n"
+  "II::::::IIFF:::::::FF           PP::::::PP   A:::::A             A:::::A   RR:::::R     R:::::R\n"
+  "I::::::::IF::::::::FF           P::::::::P  A:::::A               A:::::A  R::::::R     R:::::R\n"
+  "I::::::::IF::::::::FF           P::::::::P A:::::A                 A:::::A R::::::R     R:::::R\n"
+  "IIIIIIIIIIFFFFFFFFFFF           PPPPPPPPPPAAAAAAA                   AAAAAAARRRRRRRR     RRRRRRR\x1b[0m\n"
+  
+                                                                                            );
+    printf("\n1. JOGAR\n");
+    printf("2. VER CRIADORES\n");
+    printf("3. FINALIZAR\n");
+    
+    scanf("%d", &opcaocomeco);
+    
+    if(opcaocomeco == 1){
+        jogo();
+        break;
+    } else if(opcaocomeco == 2){
+        printf("\n\n ===========================================================================================\n\n");
+        printf("    \x1B[36mFelipe Abreu\x1B[0m     \x1b[38;5;129mAntonio Virgílio\x1B[0m     \x1B[31mLucas Podosk\x1B[0m     \x1B[33mJoão Lucas\x1B[0m     \x1B[32mMarcos Vinícius\x1B[0m");
+        printf(" \n\n ===========================================================================================\n\n\n\n");
+    } else if(opcaocomeco == 3){
+        break;
+    } else{
+        printf("\nOpção inexistente, tente denovo.\n");
+        continue;
+    }
+
+    }
+    
+    
+    return 0;
+}
+
